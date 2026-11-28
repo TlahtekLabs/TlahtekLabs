@@ -1,0 +1,288 @@
+
+@import "tailwindcss";
+
+@import "@fontsource/montserrat/400.css";
+@import "@fontsource/montserrat/500.css";
+@import "@fontsource/montserrat/600.css";
+@import "@fontsource/montserrat/700.css";
+
+/* ==========================================
+   IDENTIDAD VISUAL — TLAHTEK LABS
+========================================== */
+
+:root {
+
+  /* Colores corporativos originales */
+
+  --brand-purple: #231429;
+  --brand-amber: #F29F05;
+  --brand-gray: #D0D0D0;
+
+
+  /* ========================================
+     COLORES PRINCIPALES
+  ======================================== */
+
+  --brand-primary: var(--brand-purple);
+
+  --brand-primary-hover: color-mix(
+    in srgb, var(--brand-purple) 85%, var(--brand-gray)
+  );
+
+  --brand-accent: var(--brand-amber);
+
+
+  /* ========================================
+     SUPERFICIES
+  ======================================== */
+
+  --brand-background: var(--brand-purple);
+
+  --brand-navbar: color-mix(
+    in srgb, var(--brand-purple) 75%, black
+  );
+
+  --brand-hero: var(--brand-purple);
+
+  --brand-surface: var(--brand-gray);
+
+  --brand-card: color-mix(
+    in srgb, var(--brand-gray) 65%, white
+  );
+
+  --brand-card-hover: color-mix(
+    in srgb, var(--brand-gray) 40%, white
+  );
+
+  --brand-footer: var(--brand-navbar);
+
+
+  /* ========================================
+     TEXTOS
+  ======================================== */
+
+  --brand-heading: var(--brand-purple);
+
+  --brand-body: color-mix(
+    in srgb, var(--brand-purple) 85%, var(--brand-gray)
+  );
+
+  --brand-muted: color-mix(
+    in srgb, var(--brand-purple) 75%, var(--brand-gray)
+  );
+
+  --brand-on-dark: var(--brand-gray);
+
+  --brand-on-dark-muted: color-mix(
+    in srgb, var(--brand-gray) 85%, var(--brand-purple)
+  );
+
+  --brand-on-primary: var(--brand-gray);
+
+
+  /* ========================================
+     BORDES
+  ======================================== */
+
+  --brand-border: color-mix(
+    in srgb, var(--brand-purple) 18%, transparent
+  );
+
+  --brand-border-dark: color-mix(
+    in srgb, var(--brand-gray) 15%, transparent
+  );
+
+
+  /* ========================================
+     COLORES SUAVES
+  ======================================== */
+
+  --brand-accent-soft: color-mix(
+    in srgb, var(--brand-amber) 12%, transparent
+  );
+
+  --brand-primary-soft: color-mix(
+    in srgb, var(--brand-purple) 10%, transparent
+  );
+
+
+  /* ========================================
+     MODALES
+  ======================================== */
+
+  --brand-modal: var(--brand-gray);
+
+  --brand-modal-card: var(--brand-card);
+
+  --brand-modal-heading: var(--brand-heading);
+
+  --brand-modal-body: var(--brand-body);
+
+  --brand-modal-border: var(--brand-border);
+
+
+  /* ========================================
+     SOMBRAS
+  ======================================== */
+
+  --brand-shadow: color-mix(
+    in srgb, var(--brand-purple) 22%, transparent
+  );
+
+  --brand-shadow-primary: color-mix(
+    in srgb, var(--brand-amber) 25%, transparent
+  );
+
+
+  /* ========================================
+     TIPOGRAFÍA
+  ======================================== */
+
+  --brand-font: "Montserrat", sans-serif;
+}
+
+
+/* ==========================================
+   VARIABLES DE TAILWIND CSS 4
+========================================== */
+
+@theme inline {
+
+  /* Tipografía */
+
+  --font-sans: var(--brand-font);
+
+
+  /* Colores principales */
+
+  --color-primary: var(--brand-primary);
+  --color-primary-hover: var(--brand-primary-hover);
+  --color-accent: var(--brand-accent);
+
+
+  /* Superficies */
+
+  --color-background: var(--brand-background);
+  --color-navbar: var(--brand-navbar);
+  --color-hero: var(--brand-hero);
+  --color-surface: var(--brand-surface);
+  --color-card: var(--brand-card);
+  --color-card-hover: var(--brand-card-hover);
+  --color-footer: var(--brand-footer);
+
+
+  /* Textos */
+
+  --color-heading: var(--brand-heading);
+  --color-body: var(--brand-body);
+  --color-muted: var(--brand-muted);
+  --color-on-dark: var(--brand-on-dark);
+  --color-on-dark-muted: var(--brand-on-dark-muted);
+  --color-on-primary: var(--brand-on-primary);
+
+
+  /* Bordes */
+
+  --color-border: var(--brand-border);
+  --color-border-dark: var(--brand-border-dark);
+
+
+  /* Colores suaves */
+
+  --color-accent-soft: var(--brand-accent-soft);
+  --color-primary-soft: var(--brand-primary-soft);
+
+
+  /* Modal */
+
+  --color-modal: var(--brand-modal);
+  --color-modal-card: var(--brand-modal-card);
+  --color-modal-heading: var(--brand-modal-heading);
+  --color-modal-body: var(--brand-modal-body);
+  --color-modal-border: var(--brand-modal-border);
+}
+
+
+/* ==========================================
+   ESTILOS GLOBALES
+========================================== */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+
+  font-family: var(--brand-font);
+  font-weight: 400;
+
+  background-color: var(--brand-background);
+  color: var(--brand-on-dark);
+
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--brand-font);
+  font-weight: 700;
+}
+
+button {
+  font-family: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+::selection {
+  background-color: var(--brand-accent);
+  color: var(--brand-purple);
+}
+
+:focus-visible {
+  outline: 2px solid var(--brand-accent);
+  outline-offset: 4px;
+}
+
+
+/* ==========================================
+   TEXTURA CORPORATIVA DEL HERO
+========================================== */
+
+.hero-pattern {
+  background-color: var(--brand-hero);
+
+  background-image:
+    radial-gradient(
+      ellipse at 50% 0%,
+      color-mix(
+        in srgb, var(--brand-gray) 6%, transparent
+      ),
+      transparent 65%
+    ),
+    repeating-linear-gradient(
+      45deg,
+      transparent 0px,
+      transparent 39px,
+      color-mix(
+        in srgb, var(--brand-gray) 2%, transparent
+      ) 39px,
+      color-mix(
+        in srgb, var(--brand-gray) 2%, transparent
+      ) 40px
+    );
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
