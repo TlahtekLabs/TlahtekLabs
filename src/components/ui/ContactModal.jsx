@@ -15,7 +15,7 @@ const contactLinks = [
         name: 'Correo electrónico',
         description: 'Envíanos un mensaje',
         icon: Mail,
-        href: 'mailto:contacto@tlahteklabs.com?subject=Consulta%20de%20servicios%20-%20Tlahtek%20Labs&body=Hola%2C%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20sobre%20sus%20servicios.',
+        href: 'mailto:tlahteklabs@gmail.com?subject=Consulta%20de%20servicios%20-%20Tlahtek%20Labs&body=Hola%2C%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20sobre%20sus%20servicios.',
     },
     {
   name: 'WhatsApp',
